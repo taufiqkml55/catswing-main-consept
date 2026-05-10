@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dq3sdnqpidnxu"]
+
+[ext_resource type="Script" uid="uid://cy36koao7hyvh" path="res://script/swing_point.gd" id="1_hslvf"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bp5qh"]
+radius = 150.0
+
+[node name="SwingPoint" type="Area2D" unique_id=120737245]
+script = ExtResource("1_hslvf")
+grab_area_color = Color(0.2, 0.8, 0.29999992, 0.03137255)
+grab_area_line_color = Color(0.2, 0.8, 0.29999992, 0.105882354)
+grab_area_line_width = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2015572456]
+shape = SubResource("CircleShape2D_bp5qh")
+debug_color = Color(0.84, 0.21, 0.79800004, 0.039215688)
